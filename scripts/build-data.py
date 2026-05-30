@@ -9,7 +9,8 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
 SRC = ROOT.parent / "langpal-elysia" / "llm-generation-times.csv"
-DST = ROOT / "data" / "comparison.json"
+JSON_DST = ROOT / "data" / "comparison.json"
+JS_DST = ROOT / "data" / "comparison.js"
 
 
 def clean_csv(content: str) -> str:
@@ -56,9 +57,13 @@ def parse_rows(content: str) -> list[dict]:
 def main() -> None:
     content = clean_csv(SRC.read_text(encoding="utf-8"))
     rows = parse_rows(content)
-    DST.parent.mkdir(parents=True, exist_ok=True)
-    DST.write_text(json.dumps(rows, ensure_ascii=False, indent=2), encoding="utf-8")
-    print(f"Wrote {len(rows)} rows to {DST}")
+    JSON_DST.parent.mkdir(parents=True, exist_ok=True)
+    JSON_DST.write_text(json.dumps(rows, ensure_ascii=False, indent=2), encoding="utf-8")
+    JS_DST.write_text(
+        f"window.COMPARISON_DATA = {json.dumps(rows, ensure_ascii=False)};\n",
+        encoding="utf-8",
+    )
+    print(f"Wrote {len(rows)} rows to {JSON_DST} and {JS_DST}")
 
 
 if __name__ == "__main__":

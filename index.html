@@ -15,12 +15,12 @@
       --border: #2a3144;
       --text: #e8ecf4;
       --muted: #8b95a8;
-      --accent: #f0b429;
-      --accent-dim: #c4921f;
-      --groq: #22c55e;
-      --qwen: #60a5fa;
-      --fast: #34d399;
-      --slow: #f87171;
+      --accent: #60a5fa;
+      --accent-dim: #2563eb;
+      --groq: #38bdf8;
+      --qwen: #818cf8;
+      --fast: #67e8f9;
+      --slow: #93c5fd;
       --radius: 10px;
     }
 
@@ -146,7 +146,7 @@
 
     .view-toggle button.active {
       background: var(--accent);
-      color: #111;
+      color: #fff;
       font-weight: 500;
     }
 
@@ -201,8 +201,8 @@
       flex-shrink: 0;
     }
 
-    .provider-badge.groq { background: rgba(34, 197, 94, 0.15); color: var(--groq); }
-    .provider-badge.qwen { background: rgba(96, 165, 250, 0.15); color: var(--qwen); }
+    .provider-badge.groq { background: rgba(56, 189, 248, 0.15); color: var(--groq); }
+    .provider-badge.qwen { background: rgba(129, 140, 248, 0.15); color: var(--qwen); }
 
     .model-stats {
       display: flex;
@@ -370,14 +370,21 @@
     </section>
   </div>
 
+  <script src="data/comparison.js"></script>
   <script>
-    const DATA_URL = new URL('data/comparison.json', window.location.href).href;
-
     let allRows = [];
     let viewMode = 'compare';
 
     async function loadData() {
-      const res = await fetch(DATA_URL);
+      if (window.COMPARISON_DATA?.length) {
+        allRows = window.COMPARISON_DATA;
+        initFilters();
+        render();
+        return;
+      }
+
+      // Fallback when opened over http(s) without the bundled script
+      const res = await fetch('data/comparison.json');
       if (!res.ok) throw new Error(`Failed to load data (${res.status})`);
       allRows = await res.json();
       initFilters();
@@ -595,7 +602,9 @@
 
     loadData().catch(err => {
       document.getElementById('content').innerHTML =
-        `<div class="empty">Could not load comparison data: ${escapeHtml(err.message)}</div>`;
+        `<div class="empty">Could not load comparison data: ${escapeHtml(err.message)}.<br><br>
+         Open via a local server (<code>python3 -m http.server</code>) or run
+         <code>python3 scripts/build-data.py</code> first.</div>`;
     });
   </script>
 </body>

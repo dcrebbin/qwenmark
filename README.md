@@ -27,7 +27,9 @@ Source CSV lives in the langpal-elysia project. To refresh:
 python3 scripts/build-data.py
 ```
 
-This cleans duplicate headers from the CSV export and writes `data/comparison.json`.
+This cleans duplicate headers from the CSV export and writes `data/comparison.json` and `data/comparison.js`.
+
+The site loads data via `comparison.js` so it works when opening `index.html` directly in a browser, not only through a local server.
 
 ## Features
 

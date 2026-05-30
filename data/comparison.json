@@ -1,0 +1,1106 @@
+[
+  {
+    "timestamp": "2026-05-30T18:42:31.147Z",
+    "provider": "groq",
+    "inputText": "中學時因為喜歡唱歌也不斷參加比賽",
+    "model": "qwen/qwen3-32b",
+    "output": "In high school, I kept participating in competitions because I loved singing.",
+    "durationMs": 452.51
+  },
+  {
+    "timestamp": "2026-05-30T18:42:35.713Z",
+    "provider": "groq",
+    "inputText": "同時亦參加了學校的合唱團",
+    "model": "qwen/qwen3-32b",
+    "output": "and also joined the school choir.",
+    "durationMs": 185.51
+  },
+  {
+    "timestamp": "2026-05-30T18:42:37.837Z",
+    "provider": "groq",
+    "inputText": "中五時Winka開始接觸街頭表演",
+    "model": "qwen/qwen3-32b",
+    "output": "In Form 5, Winka started to get involved in street performance.",
+    "durationMs": 310.39
+  },
+  {
+    "timestamp": "2026-05-30T18:42:41.141Z",
+    "provider": "groq",
+    "inputText": "與一班志同道合的人走到街頭上演唱",
+    "model": "qwen/qwen3-32b",
+    "output": "Go to the streets with a group of like-minded people to perform.",
+    "durationMs": 596.25
+  },
+  {
+    "timestamp": "2026-05-30T18:42:42.738Z",
+    "provider": "groq",
+    "inputText": "慢慢一步一步向着歌唱夢想進發",
+    "model": "qwen/qwen3-32b",
+    "output": "Take it step by step toward your dream of singing.",
+    "durationMs": 199.58
+  },
+  {
+    "timestamp": "2026-05-30T18:42:45.719Z",
+    "provider": "groq",
+    "inputText": "而中五升中六的那一年",
+    "model": "qwen/qwen3-32b",
+    "output": "the year of advancing from Form 5 to Form 6",
+    "durationMs": 198.02
+  },
+  {
+    "timestamp": "2026-05-30T18:42:47.724Z",
+    "provider": "groq",
+    "inputText": "一直飽受精神病折磨的母親",
+    "model": "qwen/qwen3-32b",
+    "output": "A mother who has been tormented by mental illness all along",
+    "durationMs": 194.5
+  },
+  {
+    "timestamp": "2026-05-30T18:42:49.820Z",
+    "provider": "groq",
+    "inputText": "為控制不了自己的情緒而被送進青山醫",
+    "model": "qwen/qwen3-32b",
+    "output": "Admitted to青山 Hospital for being unable to control one's emotions. \n(Note: \"青山醫\" likely refers to \"青山 Hospital,\" a psychiatric hospital in Hong Kong. The translation assumes \"青山醫\" stands for \"青山 Hospital.\")",
+    "durationMs": 291.48
+  },
+  {
+    "timestamp": "2026-05-30T18:42:53.730Z",
+    "provider": "groq",
+    "inputText": "霎時間Winka的家裏便喪失經濟支柱",
+    "model": "qwen/qwen3-32b",
+    "output": "In an instant, Winka's family lost its economic pillar.",
+    "durationMs": 189.39
+  },
+  {
+    "timestamp": "2026-05-30T18:42:57.002Z",
+    "provider": "groq",
+    "inputText": "只剩下Winka與她的弟弟相依為命",
+    "model": "qwen/qwen3-32b",
+    "output": "Only Winka and her younger brother were left to rely on each other.",
+    "durationMs": 191.08
+  },
+  {
+    "timestamp": "2026-05-30T18:42:59.848Z",
+    "provider": "groq",
+    "inputText": "Winka只好身兼母職到外打工",
+    "model": "qwen/qwen3-32b",
+    "output": "Winka had to take on the role of a mother and work outside to make a living.",
+    "durationMs": 204.65
+  },
+  {
+    "timestamp": "2026-05-30T18:43:02.736Z",
+    "provider": "groq",
+    "inputText": "以維持生活及繼續供養弟弟讀書",
+    "model": "qwen/qwen3-32b",
+    "output": "To maintain a living and continue supporting his brother's education.",
+    "durationMs": 192.99
+  },
+  {
+    "timestamp": "2026-05-30T18:43:04.727Z",
+    "provider": "groq",
+    "inputText": "不但要兼顧上學和上班",
+    "model": "qwen/qwen3-32b",
+    "output": "Not only have to take care of going to school and going to work",
+    "durationMs": 203.8
+  },
+  {
+    "timestamp": "2026-05-30T18:43:06.686Z",
+    "provider": "groq",
+    "inputText": "也要堅持着自己的歌唱夢想",
+    "model": "qwen/qwen3-32b",
+    "output": "Also stick to your singing dream.",
+    "durationMs": 185.69
+  },
+  {
+    "timestamp": "2026-05-30T18:43:09.135Z",
+    "provider": "groq",
+    "inputText": "當時Winka深知自己不是讀書的材料",
+    "model": "qwen/qwen3-32b",
+    "output": "At that time, Winka knew deep down that she wasn't the type to excel in academics.",
+    "durationMs": 229.42
+  },
+  {
+    "timestamp": "2026-05-30T18:43:11.988Z",
+    "provider": "groq",
+    "inputText": "沒有考完DSE便已經輟學",
+    "model": "qwen/qwen3-32b",
+    "output": "Already dropped out of school before completing the DSE exam.",
+    "durationMs": 183.67
+  },
+  {
+    "timestamp": "2026-05-30T18:43:13.997Z",
+    "provider": "groq",
+    "inputText": "退學半年後便被唱片公司發掘",
+    "model": "qwen/qwen3-32b",
+    "output": "He was discovered by a record company six months after withdrawing from school.",
+    "durationMs": 194.72
+  },
+  {
+    "timestamp": "2026-05-30T18:43:15.829Z",
+    "provider": "groq",
+    "inputText": "由一個只是唱歌的小女孩",
+    "model": "qwen/qwen3-32b",
+    "output": "a little girl who just sings",
+    "durationMs": 183.53
+  },
+  {
+    "timestamp": "2026-05-30T18:43:19.412Z",
+    "provider": "groq",
+    "inputText": "搖身一變成為了歌手",
+    "model": "qwen/qwen3-32b",
+    "output": "transformed into a singer",
+    "durationMs": 181.35
+  },
+  {
+    "timestamp": "2026-05-30T18:43:20.789Z",
+    "provider": "groq",
+    "inputText": "然而成為了歌手後也不是一帆風順",
+    "model": "qwen/qwen3-32b",
+    "output": "However, it wasn't all smooth sailing after becoming a singer.",
+    "durationMs": 181.58
+  },
+  {
+    "timestamp": "2026-05-30T18:43:22.846Z",
+    "provider": "groq",
+    "inputText": "雖然之後出了兩首歌",
+    "model": "qwen/qwen3-32b",
+    "output": "Although there were two more songs released afterwards.",
+    "durationMs": 230.85
+  },
+  {
+    "timestamp": "2026-05-30T18:43:25.224Z",
+    "provider": "groq",
+    "inputText": "分別是Cupid19與無名",
+    "model": "qwen/qwen3-32b",
+    "output": "They are Cupid19 and Anonymous.",
+    "durationMs": 563.65
+  },
+  {
+    "timestamp": "2026-05-30T18:43:26.890Z",
+    "provider": "groq",
+    "inputText": "但是卻沒有在歌唱事業上泛起一絲漣漪",
+    "model": "qwen/qwen3-32b",
+    "output": "But it did not create even a ripple in their singing career.",
+    "durationMs": 240.09
+  },
+  {
+    "timestamp": "2026-05-30T18:43:27.687Z",
+    "provider": "groq",
+    "inputText": "但是卻沒有在歌唱事業上泛起一絲漣漪",
+    "model": "qwen/qwen3-32b",
+    "output": "but it did not create even a ripple in her singing career.",
+    "durationMs": 202.59
+  },
+  {
+    "timestamp": "2026-05-30T18:48:31.574Z",
+    "provider": "qwen",
+    "inputText": "中學時因為喜歡唱歌也不斷參加比賽",
+    "model": "deepseek-v4-flash",
+    "output": "In secondary school, I loved singing and kept participating in competitions.",
+    "durationMs": 673.8
+  },
+  {
+    "timestamp": "2026-05-30T18:48:34.896Z",
+    "provider": "qwen",
+    "inputText": "同時亦參加了學校的合唱團",
+    "model": "deepseek-v4-flash",
+    "output": "Also participated in the school's choir.",
+    "durationMs": 405.07
+  },
+  {
+    "timestamp": "2026-05-30T18:48:36.824Z",
+    "provider": "qwen",
+    "inputText": "中五時Winka開始接觸街頭表演",
+    "model": "deepseek-v4-flash",
+    "output": "Winka started street performing in Form 5.",
+    "durationMs": 421.64
+  },
+  {
+    "timestamp": "2026-05-30T18:48:39.644Z",
+    "provider": "qwen",
+    "inputText": "與一班志同道合的人走到街頭上演唱",
+    "model": "deepseek-v4-flash",
+    "output": "Singing on the streets with a group of like-minded people.",
+    "durationMs": 1187.46
+  },
+  {
+    "timestamp": "2026-05-30T18:48:41.896Z",
+    "provider": "qwen",
+    "inputText": "慢慢一步一步向着歌唱夢想進發",
+    "model": "deepseek-v4-flash",
+    "output": "Step by step, moving toward the dream of singing.",
+    "durationMs": 531.08
+  },
+  {
+    "timestamp": "2026-05-30T18:48:44.818Z",
+    "provider": "qwen",
+    "inputText": "而中五升中六的那一年",
+    "model": "deepseek-v4-flash",
+    "output": "In the year of advancing from Form 5 to Form 6",
+    "durationMs": 459.12
+  },
+  {
+    "timestamp": "2026-05-30T18:48:46.816Z",
+    "provider": "qwen",
+    "inputText": "一直飽受精神病折磨的母親",
+    "model": "deepseek-v4-flash",
+    "output": "The mother has been suffering from mental illness.",
+    "durationMs": 457.4
+  },
+  {
+    "timestamp": "2026-05-30T18:48:48.834Z",
+    "provider": "qwen",
+    "inputText": "因為控制不了自己的情緒而被送進青山醫",
+    "model": "deepseek-v4-flash",
+    "output": "Admitted to Castle Peak Hospital for being unable to control emotions.",
+    "durationMs": 442.75
+  },
+  {
+    "timestamp": "2026-05-30T18:48:53.047Z",
+    "provider": "qwen",
+    "inputText": "霎時間Winka的家裏便喪失經濟支柱",
+    "model": "deepseek-v4-flash",
+    "output": "In an instant, Winka's family lost its financial支柱.",
+    "durationMs": 655.97
+  },
+  {
+    "timestamp": "2026-05-30T18:48:55.825Z",
+    "provider": "qwen",
+    "inputText": "只剩下Winka與她的弟弟相依為命",
+    "model": "deepseek-v4-flash",
+    "output": "Only Winka and her younger brother are left to depend on each other.",
+    "durationMs": 452.97
+  },
+  {
+    "timestamp": "2026-05-30T18:48:59.010Z",
+    "provider": "qwen",
+    "inputText": "Winka只好身兼母職到外打工",
+    "model": "deepseek-v4-flash",
+    "output": "Winka had to take on the role of a mother and work outside the home.",
+    "durationMs": 476.52
+  },
+  {
+    "timestamp": "2026-05-30T18:49:01.148Z",
+    "provider": "qwen",
+    "inputText": "以維持生活及繼續供養弟弟讀書",
+    "model": "deepseek-v4-flash",
+    "output": "to sustain a living and continue supporting my younger brother's education",
+    "durationMs": 728.63
+  },
+  {
+    "timestamp": "2026-05-30T18:49:03.958Z",
+    "provider": "qwen",
+    "inputText": "不但要兼顧上學和上班",
+    "model": "deepseek-v4-flash",
+    "output": "Not only do I have to balance school and work",
+    "durationMs": 487.32
+  },
+  {
+    "timestamp": "2026-05-30T18:49:05.821Z",
+    "provider": "qwen",
+    "inputText": "也要堅持着自己的歌唱夢想",
+    "model": "deepseek-v4-flash",
+    "output": "Also must persist in their own singing dream.",
+    "durationMs": 421.2
+  },
+  {
+    "timestamp": "2026-05-30T18:49:07.905Z",
+    "provider": "qwen",
+    "inputText": "當時Winka深知自己不是讀書的材料",
+    "model": "deepseek-v4-flash",
+    "output": "At that time, Winka knew well that she was not cut out for studying.",
+    "durationMs": 471.53
+  },
+  {
+    "timestamp": "2026-05-30T18:49:11.175Z",
+    "provider": "qwen",
+    "inputText": "沒有考完DSE便已經輟學",
+    "model": "deepseek-v4-flash",
+    "output": "Dropped out before finishing DSE.",
+    "durationMs": 776.14
+  },
+  {
+    "timestamp": "2026-05-30T18:49:11.901Z",
+    "provider": "qwen",
+    "inputText": "退學半年後便被唱片公司發掘",
+    "model": "deepseek-v4-flash",
+    "output": "Discovered by a record company six months after dropping out of school.",
+    "durationMs": 479.37
+  },
+  {
+    "timestamp": "2026-05-30T18:49:14.821Z",
+    "provider": "qwen",
+    "inputText": "由一個只是唱歌的小女孩",
+    "model": "deepseek-v4-flash",
+    "output": "From a little girl who just sings.",
+    "durationMs": 404.22
+  },
+  {
+    "timestamp": "2026-05-30T18:49:17.111Z",
+    "provider": "qwen",
+    "inputText": "搖身一變成為了歌手",
+    "model": "deepseek-v4-flash",
+    "output": "Transformed into a singer overnight.",
+    "durationMs": 618.24
+  },
+  {
+    "timestamp": "2026-05-30T18:49:19.214Z",
+    "provider": "qwen",
+    "inputText": "然而成為了歌手後也不是一帆風順",
+    "model": "deepseek-v4-flash",
+    "output": "However, becoming a singer was not all smooth sailing.",
+    "durationMs": 469.99
+  },
+  {
+    "timestamp": "2026-05-30T18:49:22.139Z",
+    "provider": "qwen",
+    "inputText": "雖然之後出了兩首歌",
+    "model": "deepseek-v4-flash",
+    "output": "Although two songs were released afterwards.",
+    "durationMs": 738.55
+  },
+  {
+    "timestamp": "2026-05-30T18:49:25.207Z",
+    "provider": "qwen",
+    "inputText": "分別是Cupid19與無名",
+    "model": "deepseek-v4-flash",
+    "output": "Cupid19 and Anonymous",
+    "durationMs": 754.05
+  },
+  {
+    "timestamp": "2026-05-30T18:49:25.831Z",
+    "provider": "qwen",
+    "inputText": "但是卻沒有在歌唱事業上泛起一絲漣漪",
+    "model": "deepseek-v4-flash",
+    "output": "But it didn't make a ripple in her singing career.",
+    "durationMs": 441.25
+  },
+  {
+    "timestamp": "2026-05-30T18:50:37.550Z",
+    "provider": "qwen",
+    "inputText": "中學時因為喜歡唱歌也不斷參加比賽",
+    "model": "qwen3.7-max",
+    "output": "During secondary school, because of my love for singing, I kept participating in competitions.",
+    "durationMs": 1292.84
+  },
+  {
+    "timestamp": "2026-05-30T18:50:42.952Z",
+    "provider": "qwen",
+    "inputText": "同時亦參加了學校的合唱團",
+    "model": "qwen3.7-max",
+    "output": "At the same time, I also joined the school choir.",
+    "durationMs": 899.59
+  },
+  {
+    "timestamp": "2026-05-30T18:50:45.646Z",
+    "provider": "qwen",
+    "inputText": "中五時Winka開始接觸街頭表演",
+    "model": "qwen3.7-max",
+    "output": "In Secondary 5, Winka began to get involved in street performances.",
+    "durationMs": 857.11
+  },
+  {
+    "timestamp": "2026-05-30T18:50:48.455Z",
+    "provider": "qwen",
+    "inputText": "與一班志同道合的人走到街頭上演唱",
+    "model": "qwen3.7-max",
+    "output": "Taking to the streets to perform with a group of like-minded friends.",
+    "durationMs": 1483.0
+  },
+  {
+    "timestamp": "2026-05-30T18:50:50.808Z",
+    "provider": "qwen",
+    "inputText": "慢慢一步一步向着歌唱夢想進發",
+    "model": "qwen3.7-max",
+    "output": "Slowly, step by step, moving toward the dream of singing.",
+    "durationMs": 996.4
+  },
+  {
+    "timestamp": "2026-05-30T18:50:53.709Z",
+    "provider": "qwen",
+    "inputText": "而中五升中六的那一年",
+    "model": "qwen3.7-max",
+    "output": "And the year of transitioning from Secondary 5 to Secondary 6",
+    "durationMs": 912.74
+  },
+  {
+    "timestamp": "2026-05-30T18:50:55.021Z",
+    "provider": "qwen",
+    "inputText": "一直飽受精神病折磨的母親",
+    "model": "qwen3.7-max",
+    "output": "A mother who has long suffered from mental illness",
+    "durationMs": 1240.19
+  },
+  {
+    "timestamp": "2026-05-30T18:50:57.708Z",
+    "provider": "qwen",
+    "inputText": "因為控制不了自己的情緒而被送進青山醫",
+    "model": "qwen3.7-max",
+    "output": "Was admitted to Castle Peak Hospital because of an inability to control one's emotions.",
+    "durationMs": 890.76
+  },
+  {
+    "timestamp": "2026-05-30T18:51:01.865Z",
+    "provider": "qwen",
+    "inputText": "霎時間Winka的家裏便喪失經濟支柱",
+    "model": "qwen3.7-max",
+    "output": "In an instant, Winka's family lost its breadwinner.",
+    "durationMs": 816.8
+  },
+  {
+    "timestamp": "2026-05-30T18:51:04.839Z",
+    "provider": "qwen",
+    "inputText": "只剩下Winka與她的弟弟相依為命",
+    "model": "qwen3.7-max",
+    "output": "Only Winka and her younger brother are left, depending on each other for survival.",
+    "durationMs": 1072.17
+  },
+  {
+    "timestamp": "2026-05-30T18:51:06.720Z",
+    "provider": "qwen",
+    "inputText": "Winka只好身兼母職到外打工",
+    "model": "qwen3.7-max",
+    "output": "Winka had no choice but to take on the role of both mother and breadwinner, working outside the home.",
+    "durationMs": 937.64
+  },
+  {
+    "timestamp": "2026-05-30T18:51:09.924Z",
+    "provider": "qwen",
+    "inputText": "以維持生活及繼續供養弟弟讀書",
+    "model": "qwen3.7-max",
+    "output": "to make a living and continue supporting his younger brother's education",
+    "durationMs": 925.07
+  },
+  {
+    "timestamp": "2026-05-30T18:51:12.005Z",
+    "provider": "qwen",
+    "inputText": "不但要兼顧上學和上班",
+    "model": "qwen3.7-max",
+    "output": "Not only do I have to juggle school and work,",
+    "durationMs": 1195.13
+  },
+  {
+    "timestamp": "2026-05-30T18:51:13.820Z",
+    "provider": "qwen",
+    "inputText": "也要堅持着自己的歌唱夢想",
+    "model": "qwen3.7-max",
+    "output": "You must also hold on to your singing dream.",
+    "durationMs": 1018.19
+  },
+  {
+    "timestamp": "2026-05-30T18:51:15.743Z",
+    "provider": "qwen",
+    "inputText": "當時Winka深知自己不是讀書的材料",
+    "model": "qwen3.7-max",
+    "output": "At that time, Winka knew full well that she wasn't cut out for academic studies.",
+    "durationMs": 936.53
+  },
+  {
+    "timestamp": "2026-05-30T18:51:18.865Z",
+    "provider": "qwen",
+    "inputText": "沒有考完DSE便已經輟學",
+    "model": "qwen3.7-max",
+    "output": "Dropped out of school before completing the DSE.",
+    "durationMs": 1101.57
+  },
+  {
+    "timestamp": "2026-05-30T18:51:20.655Z",
+    "provider": "qwen",
+    "inputText": "退學半年後便被唱片公司發掘",
+    "model": "qwen3.7-max",
+    "output": "Half a year after dropping out of school, he was discovered by a record label.",
+    "durationMs": 873.45
+  },
+  {
+    "timestamp": "2026-05-30T18:51:23.793Z",
+    "provider": "qwen",
+    "inputText": "由一個只是唱歌的小女孩",
+    "model": "qwen3.7-max",
+    "output": "From a little girl who just sang",
+    "durationMs": 1040.77
+  },
+  {
+    "timestamp": "2026-05-30T18:51:25.925Z",
+    "provider": "qwen",
+    "inputText": "搖身一變成為了歌手",
+    "model": "qwen3.7-max",
+    "output": "Transformed into a singer overnight",
+    "durationMs": 1081.38
+  },
+  {
+    "timestamp": "2026-05-30T18:51:27.874Z",
+    "provider": "qwen",
+    "inputText": "然而成為了歌手後也不是一帆風順",
+    "model": "qwen3.7-max",
+    "output": "However, becoming a singer hasn't been smooth sailing either.",
+    "durationMs": 1052.49
+  },
+  {
+    "timestamp": "2026-05-30T18:51:30.984Z",
+    "provider": "qwen",
+    "inputText": "雖然之後出了兩首歌",
+    "model": "qwen3.7-max",
+    "output": "Although two songs were released afterwards,",
+    "durationMs": 1188.94
+  },
+  {
+    "timestamp": "2026-05-30T18:51:31.897Z",
+    "provider": "qwen",
+    "inputText": "分別是Cupid19與無名",
+    "model": "qwen3.7-max",
+    "output": "They are Cupid19 and Anonymous, respectively.",
+    "durationMs": 1074.59
+  },
+  {
+    "timestamp": "2026-05-30T18:51:33.611Z",
+    "provider": "qwen",
+    "inputText": "但是卻沒有在歌唱事業上泛起一絲漣漪",
+    "model": "qwen3.7-max",
+    "output": "However, it failed to make even the slightest ripple in their singing career.",
+    "durationMs": 789.03
+  },
+  {
+    "timestamp": "2026-05-30T18:51:35.352Z",
+    "provider": "qwen",
+    "inputText": "但是卻沒有在歌唱事業上泛起一絲漣漪",
+    "model": "qwen3.7-max",
+    "output": "But it failed to create even the slightest ripple in their singing career.",
+    "durationMs": 1375.19
+  },
+  {
+    "timestamp": "2026-05-30T18:52:55.308Z",
+    "provider": "qwen",
+    "inputText": "中學時因為喜歡唱歌也不斷參加比賽",
+    "model": "qwen3.6-flash",
+    "output": "In high school, I liked singing and constantly participated in competitions.",
+    "durationMs": 816.77
+  },
+  {
+    "timestamp": "2026-05-30T18:52:59.967Z",
+    "provider": "qwen",
+    "inputText": "同時亦參加了學校的合唱團",
+    "model": "qwen3.6-flash",
+    "output": "At the same time, I also joined the school choir.",
+    "durationMs": 483.41
+  },
+  {
+    "timestamp": "2026-05-30T18:53:02.189Z",
+    "provider": "qwen",
+    "inputText": "中五時Winka開始接觸街頭表演",
+    "model": "qwen3.6-flash",
+    "output": "In Secondary 5, Winka began to get involved in street performances.",
+    "durationMs": 662.57
+  },
+  {
+    "timestamp": "2026-05-30T18:53:03.802Z",
+    "provider": "qwen",
+    "inputText": "與一班志同道合的人走到街頭上演唱",
+    "model": "qwen3.6-flash",
+    "output": "Taking to the streets with a group of like-minded individuals to perform",
+    "durationMs": 506.43
+  },
+  {
+    "timestamp": "2026-05-30T18:53:07.000Z",
+    "provider": "qwen",
+    "inputText": "慢慢一步一步向着歌唱夢想進發",
+    "model": "qwen3.6-flash",
+    "output": "Slowly and steadily, taking one step at a time toward the dream of singing.",
+    "durationMs": 716.84
+  },
+  {
+    "timestamp": "2026-05-30T18:53:10.070Z",
+    "provider": "qwen",
+    "inputText": "而中五升中六的那一年",
+    "model": "qwen3.6-flash",
+    "output": "And the year when students move from Form 5 to Form 6",
+    "durationMs": 640.23
+  },
+  {
+    "timestamp": "2026-05-30T18:53:11.813Z",
+    "provider": "qwen",
+    "inputText": "一直飽受精神病折磨的母親",
+    "model": "qwen3.6-flash",
+    "output": "The mother who has been tormented by mental illness for a long time",
+    "durationMs": 584.53
+  },
+  {
+    "timestamp": "2026-05-30T18:53:14.019Z",
+    "provider": "qwen",
+    "inputText": "因為控制不了自己的情緒而被送進青山醫",
+    "model": "qwen3.6-flash",
+    "output": "Because he couldn't control his emotions, he was sent to Prince of Wales Hospital.",
+    "durationMs": 596.92
+  },
+  {
+    "timestamp": "2026-05-30T18:53:17.853Z",
+    "provider": "qwen",
+    "inputText": "霎時間Winka的家裏便喪失經濟支柱",
+    "model": "qwen3.6-flash",
+    "output": "In an instant, Winka's family lost its financial pillar.",
+    "durationMs": 564.93
+  },
+  {
+    "timestamp": "2026-05-30T18:53:20.822Z",
+    "provider": "qwen",
+    "inputText": "只剩下Winka與她的弟弟相依為命",
+    "model": "qwen3.6-flash",
+    "output": "Only Winka and her younger brother remained, relying on each other for survival.",
+    "durationMs": 552.35
+  },
+  {
+    "timestamp": "2026-05-30T18:53:23.896Z",
+    "provider": "qwen",
+    "inputText": "Winka只好身兼母職到外打工",
+    "model": "qwen3.6-flash",
+    "output": "Winka had to take on both maternal duties and work outside.",
+    "durationMs": 615.32
+  },
+  {
+    "timestamp": "2026-05-30T18:53:25.789Z",
+    "provider": "qwen",
+    "inputText": "以維持生活及繼續供養弟弟讀書",
+    "model": "qwen3.6-flash",
+    "output": "To make a living and continue supporting my younger brother's education",
+    "durationMs": 486.14
+  },
+  {
+    "timestamp": "2026-05-30T18:53:29.321Z",
+    "provider": "qwen",
+    "inputText": "不但要兼顧上學和上班",
+    "model": "qwen3.6-flash",
+    "output": "Not only do you have to balance school and work.",
+    "durationMs": 554.27
+  },
+  {
+    "timestamp": "2026-05-30T18:53:30.045Z",
+    "provider": "qwen",
+    "inputText": "也要堅持着自己的歌唱夢想",
+    "model": "qwen3.6-flash",
+    "output": "You must also persist in your singing dream.",
+    "durationMs": 743.75
+  },
+  {
+    "timestamp": "2026-05-30T18:53:33.110Z",
+    "provider": "qwen",
+    "inputText": "當時Winka深知自己不是讀書的材料",
+    "model": "qwen3.6-flash",
+    "output": "At that time, Winka was well aware that she was not suited for academic study.",
+    "durationMs": 573.48
+  },
+  {
+    "timestamp": "2026-05-30T18:53:35.230Z",
+    "provider": "qwen",
+    "inputText": "沒有考完DSE便已經輟學",
+    "model": "qwen3.6-flash",
+    "output": "Dropped out of school before completing the DSE exams",
+    "durationMs": 546.62
+  },
+  {
+    "timestamp": "2026-05-30T18:53:36.902Z",
+    "provider": "qwen",
+    "inputText": "退學半年後便被唱片公司發掘",
+    "model": "qwen3.6-flash",
+    "output": "He was discovered by a record label half a year after dropping out of school.",
+    "durationMs": 602.49
+  },
+  {
+    "timestamp": "2026-05-30T18:53:39.871Z",
+    "provider": "qwen",
+    "inputText": "由一個只是唱歌的小女孩",
+    "model": "qwen3.6-flash",
+    "output": "From a little girl who just sang",
+    "durationMs": 587.69
+  },
+  {
+    "timestamp": "2026-05-30T18:53:41.820Z",
+    "provider": "qwen",
+    "inputText": "搖身一變成為了歌手",
+    "model": "qwen3.6-flash",
+    "output": "Transformed into a singer overnight.",
+    "durationMs": 526.47
+  },
+  {
+    "timestamp": "2026-05-30T18:53:43.863Z",
+    "provider": "qwen",
+    "inputText": "然而成為了歌手後也不是一帆風順",
+    "model": "qwen3.6-flash",
+    "output": "However, even after becoming a singer, the journey was not smooth sailing.",
+    "durationMs": 593.12
+  },
+  {
+    "timestamp": "2026-05-30T18:53:47.243Z",
+    "provider": "qwen",
+    "inputText": "雖然之後出了兩首歌",
+    "model": "qwen3.6-flash",
+    "output": "Although two more songs were released later",
+    "durationMs": 950.33
+  },
+  {
+    "timestamp": "2026-05-30T18:53:48.880Z",
+    "provider": "qwen",
+    "inputText": "分別是Cupid19與無名",
+    "model": "qwen3.6-flash",
+    "output": "The difference is between Cupid19 and Wuming.",
+    "durationMs": 621.48
+  },
+  {
+    "timestamp": "2026-05-30T18:53:49.956Z",
+    "provider": "qwen",
+    "inputText": "但是卻沒有在歌唱事業上泛起一絲漣漪",
+    "model": "qwen3.6-flash",
+    "output": "However, it did not make a ripple in her singing career.",
+    "durationMs": 658.1
+  },
+  {
+    "timestamp": "2026-05-30T18:55:12.461Z",
+    "provider": "qwen",
+    "inputText": "中學時因為喜歡唱歌也不斷參加比賽",
+    "model": "qwen3.6-plus",
+    "output": "During secondary school, I kept entering singing competitions because of my love for singing.",
+    "durationMs": 1023.88
+  },
+  {
+    "timestamp": "2026-05-30T18:55:16.230Z",
+    "provider": "qwen",
+    "inputText": "同時亦參加了學校的合唱團",
+    "model": "qwen3.6-plus",
+    "output": "At the same time, I also joined the school choir.",
+    "durationMs": 2131.31
+  },
+  {
+    "timestamp": "2026-05-30T18:55:18.381Z",
+    "provider": "qwen",
+    "inputText": "中五時Winka開始接觸街頭表演",
+    "model": "qwen3.6-plus",
+    "output": "Winka started to get involved in street performances when she was in Form 5.",
+    "durationMs": 1272.6
+  },
+  {
+    "timestamp": "2026-05-30T18:55:19.983Z",
+    "provider": "qwen",
+    "inputText": "與一班志同道合的人走到街頭上演唱",
+    "model": "qwen3.6-plus",
+    "output": "Singing on the streets with a group of like-minded people",
+    "durationMs": 845.56
+  },
+  {
+    "timestamp": "2026-05-30T18:55:26.170Z",
+    "provider": "qwen",
+    "inputText": "慢慢一步一步向着歌唱夢想進發",
+    "model": "qwen3.6-plus",
+    "output": "Slowly, step by step, move towards the dream of singing.",
+    "durationMs": 4053.56
+  },
+  {
+    "timestamp": "2026-05-30T18:55:26.428Z",
+    "provider": "qwen",
+    "inputText": "而中五升中六的那一年",
+    "model": "qwen3.6-plus",
+    "output": "And the year when I moved from Form 5 to Form 6",
+    "durationMs": 1230.85
+  },
+  {
+    "timestamp": "2026-05-30T18:55:28.007Z",
+    "provider": "qwen",
+    "inputText": "一直飽受精神病折磨的母親",
+    "model": "qwen3.6-plus",
+    "output": "The mother who has long been tormented by mental illness",
+    "durationMs": 1877.84
+  },
+  {
+    "timestamp": "2026-05-30T18:55:30.488Z",
+    "provider": "qwen",
+    "inputText": "因為控制不了自己的情緒而被送進青山醫",
+    "model": "qwen3.6-plus",
+    "output": "Because he couldn't control his emotions, he was sent to Castle Peak Hospital.",
+    "durationMs": 1022.02
+  },
+  {
+    "timestamp": "2026-05-30T18:55:34.129Z",
+    "provider": "qwen",
+    "inputText": "霎時間Winka的家裏便喪失經濟支柱",
+    "model": "qwen3.6-plus",
+    "output": "In an instant, Winka's family lost its financial pillar.",
+    "durationMs": 972.52
+  },
+  {
+    "timestamp": "2026-05-30T18:55:37.227Z",
+    "provider": "qwen",
+    "inputText": "只剩下Winka與她的弟弟相依為命",
+    "model": "qwen3.6-plus",
+    "output": "Only Winka and her younger brother are left to depend on each other.",
+    "durationMs": 1097.99
+  },
+  {
+    "timestamp": "2026-05-30T18:55:39.157Z",
+    "provider": "qwen",
+    "inputText": "Winka只好身兼母職到外打工",
+    "model": "qwen3.6-plus",
+    "output": "Winka had no choice but to take on the role of a mother and work outside.",
+    "durationMs": 1050.88
+  },
+  {
+    "timestamp": "2026-05-30T18:55:42.238Z",
+    "provider": "qwen",
+    "inputText": "以維持生活及繼續供養弟弟讀書",
+    "model": "qwen3.6-plus",
+    "output": "to maintain a livelihood and continue supporting my younger brother's education",
+    "durationMs": 1103.44
+  },
+  {
+    "timestamp": "2026-05-30T18:55:45.094Z",
+    "provider": "qwen",
+    "inputText": "不但要兼顧上學和上班",
+    "model": "qwen3.6-plus",
+    "output": "Not only do you have to balance going to school and working.",
+    "durationMs": 2006.48
+  },
+  {
+    "timestamp": "2026-05-30T18:55:46.248Z",
+    "provider": "qwen",
+    "inputText": "也要堅持着自己的歌唱夢想",
+    "model": "qwen3.6-plus",
+    "output": "Also persist in holding onto your singing dreams.",
+    "durationMs": 1177.04
+  },
+  {
+    "timestamp": "2026-05-30T18:55:48.655Z",
+    "provider": "qwen",
+    "inputText": "當時Winka深知自己不是讀書的材料",
+    "model": "qwen3.6-plus",
+    "output": "At that time, Winka was well aware that she was not cut out for studying.",
+    "durationMs": 1297.91
+  },
+  {
+    "timestamp": "2026-05-30T18:55:51.224Z",
+    "provider": "qwen",
+    "inputText": "沒有考完DSE便已經輟學",
+    "model": "qwen3.6-plus",
+    "output": "Dropped out of school before finishing the DSE exams.",
+    "durationMs": 1147.67
+  },
+  {
+    "timestamp": "2026-05-30T18:55:55.251Z",
+    "provider": "qwen",
+    "inputText": "退學半年後便被唱片公司發掘",
+    "model": "qwen3.6-plus",
+    "output": "Half a year after dropping out of school, he was discovered by a record company.",
+    "durationMs": 3116.64
+  },
+  {
+    "timestamp": "2026-05-30T18:55:58.688Z",
+    "provider": "qwen",
+    "inputText": "搖身一變成為了歌手",
+    "model": "qwen3.6-plus",
+    "output": "Suddenly transformed into a singer.",
+    "durationMs": 1199.64
+  },
+  {
+    "timestamp": "2026-05-30T18:55:59.273Z",
+    "provider": "qwen",
+    "inputText": "由一個只是唱歌的小女孩",
+    "model": "qwen3.6-plus",
+    "output": "From a little girl who only sings",
+    "durationMs": 3867.32
+  },
+  {
+    "timestamp": "2026-05-30T18:56:01.907Z",
+    "provider": "qwen",
+    "inputText": "然而成為了歌手後也不是一帆風順",
+    "model": "qwen3.6-plus",
+    "output": "However, becoming a singer hasn’t been smooth sailing.",
+    "durationMs": 1756.14
+  },
+  {
+    "timestamp": "2026-05-30T18:56:03.947Z",
+    "provider": "qwen",
+    "inputText": "雖然之後出了兩首歌",
+    "model": "qwen3.6-plus",
+    "output": "Although two songs were released afterwards",
+    "durationMs": 1555.41
+  },
+  {
+    "timestamp": "2026-05-30T18:56:04.383Z",
+    "provider": "qwen",
+    "inputText": "分別是Cupid19與無名",
+    "model": "qwen3.6-plus",
+    "output": "The difference is Cupid19 and Nameless.",
+    "durationMs": 1231.33
+  },
+  {
+    "timestamp": "2026-05-30T18:59:57.013Z",
+    "provider": "qwen",
+    "inputText": "中學時因為喜歡唱歌也不斷參加比賽",
+    "model": "qwen3-32b",
+    "output": "In high school, I kept participating in competitions because I loved singing.",
+    "durationMs": 540.1
+  },
+  {
+    "timestamp": "2026-05-30T19:00:01.518Z",
+    "provider": "qwen",
+    "inputText": "同時亦參加了學校的合唱團",
+    "model": "qwen3-32b",
+    "output": "and also joined the school choir.",
+    "durationMs": 318.93
+  },
+  {
+    "timestamp": "2026-05-30T19:00:03.449Z",
+    "provider": "qwen",
+    "inputText": "中五時Winka開始接觸街頭表演",
+    "model": "qwen3-32b",
+    "output": "Winka started doing street performances in Form 5.",
+    "durationMs": 324.76
+  },
+  {
+    "timestamp": "2026-05-30T19:00:06.489Z",
+    "provider": "qwen",
+    "inputText": "與一班志同道合的人走到街頭上演唱",
+    "model": "qwen3-32b",
+    "output": "Go to the streets to perform with a group of like-minded people.",
+    "durationMs": 364.56
+  },
+  {
+    "timestamp": "2026-05-30T19:00:08.731Z",
+    "provider": "qwen",
+    "inputText": "慢慢一步一步向着歌唱夢想進發",
+    "model": "qwen3-32b",
+    "output": "Take it step by step towards your singing dream.",
+    "durationMs": 617.23
+  },
+  {
+    "timestamp": "2026-05-30T19:00:11.468Z",
+    "provider": "qwen",
+    "inputText": "而中五升中六的那一年",
+    "model": "qwen3-32b",
+    "output": "the year when I was promoted from Secondary 5 to Secondary 6",
+    "durationMs": 349.29
+  },
+  {
+    "timestamp": "2026-05-30T19:00:13.464Z",
+    "provider": "qwen",
+    "inputText": "一直飽受精神病折磨的母親",
+    "model": "qwen3-32b",
+    "output": "A mother who has been suffering from mental illness for a long time",
+    "durationMs": 341.05
+  },
+  {
+    "timestamp": "2026-05-30T19:00:15.707Z",
+    "provider": "qwen",
+    "inputText": "因為控制不了自己的情緒而被送進青山醫",
+    "model": "qwen3-32b",
+    "output": "Sent to Qing Shan Hospital due to being unable to control one's emotions.",
+    "durationMs": 355.23
+  },
+  {
+    "timestamp": "2026-05-30T19:00:19.712Z",
+    "provider": "qwen",
+    "inputText": "霎時間Winka的家裏便喪失經濟支柱",
+    "model": "qwen3-32b",
+    "output": "At once, Winka's family lost its economic pillar.",
+    "durationMs": 343.67
+  },
+  {
+    "timestamp": "2026-05-30T19:00:22.734Z",
+    "provider": "qwen",
+    "inputText": "只剩下Winka與她的弟弟相依為命",
+    "model": "qwen3-32b",
+    "output": "Only Winka and her younger brother are left to rely on each other.",
+    "durationMs": 605.06
+  },
+  {
+    "timestamp": "2026-05-30T19:00:25.526Z",
+    "provider": "qwen",
+    "inputText": "Winka只好身兼母職到外打工",
+    "model": "qwen3-32b",
+    "output": "Winka had to take on the role of a mother and work outside to earn a living.",
+    "durationMs": 383.95
+  },
+  {
+    "timestamp": "2026-05-30T19:00:28.479Z",
+    "provider": "qwen",
+    "inputText": "以維持生活及繼續供養弟弟讀書",
+    "model": "qwen3-32b",
+    "output": "to maintain a living and continue to support his younger brother's education",
+    "durationMs": 308.92
+  },
+  {
+    "timestamp": "2026-05-30T19:00:30.465Z",
+    "provider": "qwen",
+    "inputText": "不但要兼顧上學和上班",
+    "model": "qwen3-32b",
+    "output": "have to juggle going to school and work",
+    "durationMs": 340.91
+  },
+  {
+    "timestamp": "2026-05-30T19:00:32.400Z",
+    "provider": "qwen",
+    "inputText": "也要堅持着自己的歌唱夢想",
+    "model": "qwen3-32b",
+    "output": "Also stick to your singing dreams.",
+    "durationMs": 280.63
+  },
+  {
+    "timestamp": "2026-05-30T19:00:34.592Z",
+    "provider": "qwen",
+    "inputText": "當時Winka深知自己不是讀書的材料",
+    "model": "qwen3-32b",
+    "output": "At that time, Winka realized she was not the type who is good at studying.",
+    "durationMs": 468.67
+  },
+  {
+    "timestamp": "2026-05-30T19:00:37.434Z",
+    "provider": "qwen",
+    "inputText": "沒有考完DSE便已經輟學",
+    "model": "qwen3-32b",
+    "output": "Dropping out before completing the DSE exams.",
+    "durationMs": 293.6
+  },
+  {
+    "timestamp": "2026-05-30T19:00:39.665Z",
+    "provider": "qwen",
+    "inputText": "退學半年後便被唱片公司發掘",
+    "model": "qwen3-32b",
+    "output": "Was discovered by a record company six months after dropping out of school.",
+    "durationMs": 339.96
+  },
+  {
+    "timestamp": "2026-05-30T19:00:41.511Z",
+    "provider": "qwen",
+    "inputText": "由一個只是唱歌的小女孩",
+    "model": "qwen3-32b",
+    "output": "a little girl who just sings",
+    "durationMs": 260.07
+  },
+  {
+    "timestamp": "2026-05-30T19:00:45.226Z",
+    "provider": "qwen",
+    "inputText": "搖身一變成為了歌手",
+    "model": "qwen3-32b",
+    "output": "Transformed into a singer.",
+    "durationMs": 231.73
+  },
+  {
+    "timestamp": "2026-05-30T19:00:46.779Z",
+    "provider": "qwen",
+    "inputText": "然而成為了歌手後也不是一帆風順",
+    "model": "qwen3-32b",
+    "output": "However, it wasn't all smooth sailing after becoming a singer.",
+    "durationMs": 397.19
+  },
+  {
+    "timestamp": "2026-05-30T19:00:48.385Z",
+    "provider": "qwen",
+    "inputText": "雖然之後出了兩首歌",
+    "model": "qwen3-32b",
+    "output": "Although there were two more songs released afterwards",
+    "durationMs": 270.87
+  },
+  {
+    "timestamp": "2026-05-30T19:00:50.651Z",
+    "provider": "qwen",
+    "inputText": "分別是Cupid19與無名",
+    "model": "qwen3-32b",
+    "output": "They are Cupid19 and Unknown",
+    "durationMs": 283.06
+  }
+]
